@@ -1,0 +1,1396 @@
+{
+  "total": 212,
+  "photos_available": 199,
+  "needs_manual_review": 13,
+  "items": [
+    {
+      "id": "komodo",
+      "name": "Komodo",
+      "status": "already_present",
+      "file": "assets/images/komodo.jpg"
+    },
+    {
+      "id": "orangutan",
+      "name": "Orangutan Kalimantan",
+      "status": "already_present",
+      "file": "assets/images/orangutan.jpg"
+    },
+    {
+      "id": "harimau",
+      "name": "Harimau Sumatra",
+      "status": "already_present",
+      "file": "assets/images/harimau.jpg"
+    },
+    {
+      "id": "cenderawasih",
+      "name": "Cenderawasih",
+      "status": "already_present",
+      "file": "assets/images/cenderawasih.jpg"
+    },
+    {
+      "id": "anoa",
+      "name": "Anoa",
+      "status": "already_present",
+      "file": "assets/images/anoa.jpg"
+    },
+    {
+      "id": "badak-jawa",
+      "name": "Badak Jawa",
+      "status": "already_present",
+      "file": "assets/images/badakjawa.jpg"
+    },
+    {
+      "id": "gajah",
+      "name": "Gajah Sumatra",
+      "status": "already_present",
+      "file": "assets/images/gajahsumatra.jpg"
+    },
+    {
+      "id": "penyu",
+      "name": "Penyu Hijau",
+      "status": "already_present",
+      "file": "assets/images/penyu.jpg"
+    },
+    {
+      "id": "dugong",
+      "name": "Dugong",
+      "status": "already_present",
+      "file": "assets/images/dugong.jpg"
+    },
+    {
+      "id": "kasuari",
+      "name": "Kasuari",
+      "status": "already_present",
+      "file": "assets/images/kasuari.jpg"
+    },
+    {
+      "id": "bekantan",
+      "name": "Bekantan",
+      "status": "already_present",
+      "file": "assets/images/bekantan.jpg"
+    },
+    {
+      "id": "manta",
+      "name": "Pari Manta Karang",
+      "status": "already_present",
+      "file": "assets/images/manta.jpg"
+    },
+    {
+      "id": "jalak-bali",
+      "name": "Jalak Bali",
+      "status": "already_present",
+      "file": "assets/images/jalak-bali.jpg"
+    },
+    {
+      "id": "maleo",
+      "name": "Maleo",
+      "status": "already_present",
+      "file": "assets/images/maleo.jpg"
+    },
+    {
+      "id": "rangkong",
+      "name": "Rangkong Badak",
+      "status": "already_present",
+      "file": "assets/images/rangkong.jpg"
+    },
+    {
+      "id": "elang-jawa",
+      "name": "Elang Jawa",
+      "status": "already_present",
+      "file": "assets/images/elang-jawa.jpg"
+    },
+    {
+      "id": "banteng",
+      "name": "Banteng",
+      "status": "already_present",
+      "file": "assets/images/banteng.jpg"
+    },
+    {
+      "id": "babirusa",
+      "name": "Babirusa",
+      "status": "already_present",
+      "file": "assets/images/babirusa.jpg"
+    },
+    {
+      "id": "tarsius",
+      "name": "Tarsius",
+      "status": "already_present",
+      "file": "assets/images/tarsius.jpg"
+    },
+    {
+      "id": "lutung",
+      "name": "Lutung Jawa",
+      "status": "already_present",
+      "file": "assets/images/lutung.jpg"
+    },
+    {
+      "id": "macan-dahan",
+      "name": "Macan Dahan Sunda",
+      "status": "already_present",
+      "file": "assets/images/macan-dahan.jpg"
+    },
+    {
+      "id": "kucing-merah",
+      "name": "Kucing Merah Kalimantan",
+      "status": "already_present",
+      "file": "assets/images/kucingmerah.jpg"
+    },
+    {
+      "id": "kancil",
+      "name": "Kancil",
+      "status": "already_present",
+      "file": "assets/images/kancil.jpg"
+    },
+    {
+      "id": "rusa-timor",
+      "name": "Rusa Timor",
+      "status": "already_present",
+      "file": "assets/images/rusa-timor.jpg"
+    },
+    {
+      "id": "kakatua",
+      "name": "Kakatua Jambul Kuning",
+      "status": "already_present",
+      "file": "assets/images/kakatuajambulkuning.jpg"
+    },
+    {
+      "id": "nuri",
+      "name": "Nuri Bayan",
+      "status": "already_present",
+      "file": "assets/images/nuri.jpg"
+    },
+    {
+      "id": "kakatua-raja",
+      "name": "Kakatua Raja",
+      "status": "already_present",
+      "file": "assets/images/kakatua-raja.jpg"
+    },
+    {
+      "id": "merak-hijau",
+      "name": "Merak Hijau",
+      "status": "already_present",
+      "file": "assets/images/merak-hijau.jpg"
+    },
+    {
+      "id": "nuri-kepala-hitam",
+      "name": "Nuri Kepala Hitam",
+      "status": "already_present",
+      "file": "assets/images/nuri-kepala-hitam.jpg"
+    },
+    {
+      "id": "ular-sanca",
+      "name": "Sanca Kembang",
+      "status": "already_present",
+      "file": "assets/images/ular-sanca.jpg"
+    },
+    {
+      "id": "buaya-muara",
+      "name": "Buaya Muara",
+      "status": "already_present",
+      "file": "assets/images/Crocodylus porosus.jpg"
+    },
+    {
+      "id": "biawak-air",
+      "name": "Biawak Air",
+      "status": "already_present",
+      "file": "assets/images/biawak-air.jpg"
+    },
+    {
+      "id": "soa-layar",
+      "name": "Soa Layar",
+      "status": "already_present",
+      "file": "assets/images/soa-layar.jpg"
+    },
+    {
+      "id": "kura-kura-leher-ular",
+      "name": "Kura-kura Leher Ular Rote",
+      "status": "already_present",
+      "file": "assets/images/kura-kura-leher-ular.jpg"
+    },
+    {
+      "id": "katak-pohon",
+      "name": "Katak Pohon Bergaris",
+      "status": "already_present",
+      "file": "assets/images/katak-pohon.jpg"
+    },
+    {
+      "id": "kodok-bangkong",
+      "name": "Kodok Buduk",
+      "status": "already_present",
+      "file": "assets/images/kodok-bangkong.jpg"
+    },
+    {
+      "id": "katak-merah",
+      "name": "Katak Merah",
+      "status": "already_present",
+      "file": "assets/images/Leptophryne cruentata.jpg"
+    },
+    {
+      "id": "hiu-paus",
+      "name": "Hiu Paus",
+      "status": "already_present",
+      "file": "assets/images/hiu-paus.jpg"
+    },
+    {
+      "id": "lumba-lumba",
+      "name": "Lumba-lumba Hidung Botol",
+      "status": "already_present",
+      "file": "assets/images/lumba-lumba.jpg"
+    },
+    {
+      "id": "paus-biru",
+      "name": "Paus Biru",
+      "status": "already_present",
+      "file": "assets/images/paus-biru.jpg"
+    },
+    {
+      "id": "paus-sperma",
+      "name": "Paus Sperma",
+      "status": "already_present",
+      "file": "assets/images/paus-sperma.jpg"
+    },
+    {
+      "id": "lumba-lumba-irrawaddy",
+      "name": "Pesut Mahakam",
+      "status": "already_present",
+      "file": "assets/images/lumba-lumba-irrawaddy.jpg"
+    },
+    {
+      "id": "ikan-coelacanth",
+      "name": "Coelacanth Sulawesi",
+      "status": "already_present",
+      "file": "assets/images/Latimeria menadoensis.jpg"
+    },
+    {
+      "id": "ikan-badut",
+      "name": "Ikan Badut",
+      "status": "already_present",
+      "file": "assets/images/ikan-badut.jpg"
+    },
+    {
+      "id": "kuda-laut",
+      "name": "Kuda Laut",
+      "status": "already_present",
+      "file": "assets/images/kuda-laut.jpg"
+    },
+    {
+      "id": "kerang-mutiara",
+      "name": "Kerang Mutiara",
+      "status": "already_present",
+      "file": "assets/images/kerang-mutiara.jpg"
+    },
+    {
+      "id": "kepiting-kenari",
+      "name": "Kepiting Kenari",
+      "status": "already_present",
+      "file": "assets/images/kepiting-kenari.jpg"
+    },
+    {
+      "id": "kupu-kupu-raja",
+      "name": "Kupu-kupu Raja",
+      "status": "already_present",
+      "file": "assets/images/kupu-kupu-raja.jpg"
+    },
+    {
+      "id": "kupu-kupu-papua",
+      "name": "Kupu-kupu Sayap Burung",
+      "status": "already_present",
+      "file": "assets/images/kupu-kupu-papua.jpg"
+    },
+    {
+      "id": "kumbang-tanduk",
+      "name": "Kumbang Tanduk",
+      "status": "already_present",
+      "file": "assets/images/kumbang-tanduk.jpg"
+    },
+    {
+      "id": "lebah-madu",
+      "name": "Lebah Madu Asia",
+      "status": "already_present",
+      "file": "assets/images/lebah-madu.jpg"
+    },
+    {
+      "id": "kuskus",
+      "name": "Kuskus Beruang",
+      "status": "already_present",
+      "file": "assets/images/kuskus.jpg"
+    },
+    {
+      "id": "walabi",
+      "name": "Walabi Lincah",
+      "status": "already_present",
+      "file": "assets/images/walabi.jpg"
+    },
+    {
+      "id": "landak-papua",
+      "name": "Landak Papua",
+      "status": "already_present",
+      "file": "assets/images/landak-papua.jpg"
+    },
+    {
+      "id": "kucing-emas-asia",
+      "name": "Kucing Emas Asia",
+      "status": "already_present",
+      "file": "assets/images/kucing-emas-asia.jpg"
+    },
+    {
+      "id": "kucing-batu",
+      "name": "Kucing Batu",
+      "status": "already_present",
+      "file": "assets/images/kucing-batu.jpg"
+    },
+    {
+      "id": "kucing-kuwuk",
+      "name": "Kucing Kuwuk",
+      "status": "already_present",
+      "file": "assets/images/kucing-kuwuk.jpg"
+    },
+    {
+      "id": "kucing-bakau",
+      "name": "Kucing Bakau",
+      "status": "already_present",
+      "file": "assets/images/kucing-bakau.jpg"
+    },
+    {
+      "id": "kijang-muncak",
+      "name": "Kijang Muncak",
+      "status": "already_present",
+      "file": "assets/images/kijang-muncak.jpg"
+    },
+    {
+      "id": "rusa-sambar",
+      "name": "Rusa Sambar",
+      "status": "already_present",
+      "file": "assets/images/rusa-sambar.jpg"
+    },
+    {
+      "id": "pelanduk-napu",
+      "name": "Pelanduk Napu",
+      "status": "already_present",
+      "file": "assets/images/pelanduk-napu.jpg"
+    },
+    {
+      "id": "tapir-asia",
+      "name": "Tapir Asia",
+      "status": "already_present",
+      "file": "assets/images/tapir-asia.jpg"
+    },
+    {
+      "id": "siamang",
+      "name": "Siamang",
+      "status": "already_present",
+      "file": "assets/images/siamang.jpg"
+    },
+    {
+      "id": "owa-jawa",
+      "name": "Owa Jawa",
+      "status": "already_present",
+      "file": "assets/images/owa-jawa.jpg"
+    },
+    {
+      "id": "owa-kalimantan",
+      "name": "Owa Kalimantan",
+      "status": "already_present",
+      "file": "assets/images/owa-kalimantan.jpg"
+    },
+    {
+      "id": "lutung-kelabu",
+      "name": "Lutung Kelabu",
+      "status": "already_present",
+      "file": "assets/images/lutung-kelabu.jpg"
+    },
+    {
+      "id": "surili",
+      "name": "Surili",
+      "status": "already_present",
+      "file": "assets/images/surili.jpg"
+    },
+    {
+      "id": "kukang-jawa",
+      "name": "Kukang Jawa",
+      "status": "already_present",
+      "file": "assets/images/kukang-jawa.jpg"
+    },
+    {
+      "id": "kukang-sunda",
+      "name": "Kukang Sunda",
+      "status": "already_present",
+      "file": "assets/images/kukang-sunda.jpg"
+    },
+    {
+      "id": "tarsius-sulawesi",
+      "name": "Tarsius Sulawesi",
+      "status": "already_present",
+      "file": "assets/images/tarsius-sulawesi.jpg"
+    },
+    {
+      "id": "monyet-hitam-sulawesi",
+      "name": "Monyet Hitam Sulawesi",
+      "status": "already_present",
+      "file": "assets/images/monyet-hitam-sulawesi.jpg"
+    },
+    {
+      "id": "monyet-ekor-panjang",
+      "name": "Monyet Ekor Panjang",
+      "status": "already_present",
+      "file": "assets/images/monyet-ekor-panjang.jpg"
+    },
+    {
+      "id": "kuskus-tutul",
+      "name": "Kuskus Tutul",
+      "status": "already_present",
+      "file": "assets/images/kuskus-tutul.jpg"
+    },
+    {
+      "id": "kuskus-tanah",
+      "name": "Kuskus Tanah",
+      "status": "already_present",
+      "file": "assets/images/kuskus-tanah.jpg"
+    },
+    {
+      "id": "kanguru-pohon-goodfellow",
+      "name": "Kanguru Pohon Goodfellow",
+      "status": "already_present",
+      "file": "assets/images/kanguru-pohon-goodfellow.jpg"
+    },
+    {
+      "id": "kanguru-pohon-mantel-emas",
+      "name": "Kanguru Pohon Mantel Emas",
+      "status": "already_present",
+      "file": "assets/images/Dendrolagus pulcherrimus.jpg"
+    },
+    {
+      "id": "landak-jawa",
+      "name": "Landak Jawa",
+      "status": "already_present",
+      "file": "assets/images/landak-jawa.jpg"
+    },
+    {
+      "id": "trenggiling-sunda",
+      "name": "Trenggiling Sunda",
+      "status": "already_present",
+      "file": "assets/images/trenggiling-sunda.jpg"
+    },
+    {
+      "id": "bajing-terbang",
+      "name": "Bajing Terbang",
+      "status": "already_present",
+      "file": "assets/images/Hylopetessp.jpg"
+    },
+    {
+      "id": "musang-luwak",
+      "name": "Musang Luwak",
+      "status": "already_present",
+      "file": "assets/images/musang-luwak.jpg"
+    },
+    {
+      "id": "binturung",
+      "name": "Binturung",
+      "status": "already_present",
+      "file": "assets/images/binturung.jpg"
+    },
+    {
+      "id": "beruang-madu",
+      "name": "Beruang Madu",
+      "status": "already_present",
+      "file": "assets/images/beruang-madu.jpg"
+    },
+    {
+      "id": "anjing-ajag",
+      "name": "Anjing Ajag",
+      "status": "already_present",
+      "file": "assets/images/anjing-ajag.jpg"
+    },
+    {
+      "id": "lumba-lumba-hidung-botol-indo-pasifik",
+      "name": "Lumba-lumba Hidung Botol Indo-Pasifik",
+      "status": "already_present",
+      "file": "assets/images/lumba-lumba-hidung-botol-indo-pasifik.jpg"
+    },
+    {
+      "id": "paus-bungkuk",
+      "name": "Paus Bungkuk",
+      "status": "already_present",
+      "file": "assets/images/paus-bungkuk.jpg"
+    },
+    {
+      "id": "kelelawar-buah",
+      "name": "Kelelawar Buah",
+      "status": "already_present",
+      "file": "assets/images/kelelawar-buah.jpg"
+    },
+    {
+      "id": "kelelawar-tapal-kuda",
+      "name": "Kelelawar Tapal Kuda",
+      "status": "already_present",
+      "file": "assets/images/kelelawar-tapal-kuda.jpg"
+    },
+    {
+      "id": "elang-flores",
+      "name": "Elang Flores",
+      "status": "already_present",
+      "file": "assets/images/elang-flores.jpg"
+    },
+    {
+      "id": "elang-bondol",
+      "name": "Elang Bondol",
+      "status": "already_present",
+      "file": "assets/images/elang-bondol.jpg"
+    },
+    {
+      "id": "elang-laut-perut-putih",
+      "name": "Elang Laut Perut Putih",
+      "status": "already_present",
+      "file": "assets/images/elang-laut-perut-putih.jpg"
+    },
+    {
+      "id": "rangkong-gading",
+      "name": "Rangkong Gading",
+      "status": "already_present",
+      "file": "assets/images/rangkong-gading.jpg"
+    },
+    {
+      "id": "julang-emas",
+      "name": "Julang Emas",
+      "status": "already_present",
+      "file": "assets/images/julang-emas.jpg"
+    },
+    {
+      "id": "kakatua-maluku",
+      "name": "Kakatua Maluku",
+      "status": "already_present",
+      "file": "assets/images/kakatua-maluku.jpg"
+    },
+    {
+      "id": "jalak-putih",
+      "name": "Jalak Putih",
+      "status": "already_present",
+      "file": "assets/images/jalak-putih.jpg"
+    },
+    {
+      "id": "kasuari-gelambir-ganda",
+      "name": "Kasuari Gelambir Ganda",
+      "status": "already_present",
+      "file": "assets/images/kasuari-gelambir-ganda.jpg"
+    },
+    {
+      "id": "kasuari-kerdil",
+      "name": "Kasuari Kerdil",
+      "status": "already_present",
+      "file": "assets/images/kasuarikerdil.jpg"
+    },
+    {
+      "id": "cenderawasih-merah",
+      "name": "Cenderawasih Merah",
+      "status": "already_present",
+      "file": "assets/images/cenderawasih-merah.jpg"
+    },
+    {
+      "id": "cenderawasih-wilson",
+      "name": "Cenderawasih Wilson",
+      "status": "already_present",
+      "file": "assets/images/cenderawasih-wilson.jpg"
+    },
+    {
+      "id": "cenderawasih-botak",
+      "name": "Cenderawasih Botak",
+      "status": "already_present",
+      "file": "assets/images/cenderawasih-botak.jpg"
+    },
+    {
+      "id": "cenderawasih-kuning-besar",
+      "name": "Cenderawasih Kuning Besar",
+      "status": "already_present",
+      "file": "assets/images/cenderawasih-kuning-besar.jpg"
+    },
+    {
+      "id": "nuri-tanimbar",
+      "name": "Nuri Tanimbar",
+      "status": "already_present",
+      "file": "assets/images/nuri-tanimbar.jpg"
+    },
+    {
+      "id": "serindit-melayu",
+      "name": "Serindit Melayu",
+      "status": "already_present",
+      "file": "assets/images/serindit-melayu.jpg"
+    },
+    {
+      "id": "ayam-hutan-merah",
+      "name": "Ayam Hutan Merah",
+      "status": "already_present",
+      "file": "assets/images/ayam-hutan-merah.jpg"
+    },
+    {
+      "id": "poksai-kuda",
+      "name": "Poksai Kuda",
+      "status": "already_present",
+      "file": "assets/images/poksai-kuda.jpg"
+    },
+    {
+      "id": "cucak-rawa",
+      "name": "Cucak Rawa",
+      "status": "already_present",
+      "file": "assets/images/cucak-rawa.jpg"
+    },
+    {
+      "id": "bubut-jawa",
+      "name": "Bubut Jawa",
+      "status": "already_present",
+      "file": "assets/images/bubut-jawa.jpg"
+    },
+    {
+      "id": "bangau-tongtong",
+      "name": "Bangau Tongtong",
+      "status": "already_present",
+      "file": "assets/images/bangau-tongtong.jpg"
+    },
+    {
+      "id": "pecuk-ular-asia",
+      "name": "Pecuk Ular Asia",
+      "status": "already_present",
+      "file": "assets/images/pecuk-ular-asia.jpg"
+    },
+    {
+      "id": "biawak-pohon-hijau",
+      "name": "Biawak Pohon Hijau",
+      "status": "already_present",
+      "file": "assets/images/biawak-pohon-hijau.jpg"
+    },
+    {
+      "id": "sanca-bodo",
+      "name": "Sanca Bodo",
+      "status": "already_present",
+      "file": "assets/images/sanca-bodo.jpg"
+    },
+    {
+      "id": "ular-weling",
+      "name": "Ular Weling",
+      "status": "already_present",
+      "file": "assets/images/ular-weling.jpg"
+    },
+    {
+      "id": "ular-welang",
+      "name": "Ular Welang",
+      "status": "already_present",
+      "file": "assets/images/Bungarus fasciatus.jpg"
+    },
+    {
+      "id": "kobra-jawa",
+      "name": "Kobra Jawa",
+      "status": "already_present",
+      "file": "assets/images/kobra-jawa.jpg"
+    },
+    {
+      "id": "ular-kobra-sumatra",
+      "name": "Ular Kobra Sumatra",
+      "status": "already_present",
+      "file": "assets/images/ular-kobra-sumatra.jpg"
+    },
+    {
+      "id": "penyu-sisik",
+      "name": "Penyu Sisik",
+      "status": "already_present",
+      "file": "assets/images/penyu-sisik.jpg"
+    },
+    {
+      "id": "penyu-lekang",
+      "name": "Penyu Lekang",
+      "status": "already_present",
+      "file": "assets/images/penyu-lekang.jpg"
+    },
+    {
+      "id": "penyu-belimbing",
+      "name": "Penyu Belimbing",
+      "status": "already_present",
+      "file": "assets/images/penyu-belimbing.jpg"
+    },
+    {
+      "id": "penyu-tempayan",
+      "name": "Penyu Tempayan",
+      "status": "already_present",
+      "file": "assets/images/penyu-tempayan.jpg"
+    },
+    {
+      "id": "buaya-siam",
+      "name": "Buaya Siam",
+      "status": "already_present",
+      "file": "assets/images/buaya-siam.jpg"
+    },
+    {
+      "id": "kura-kura-ambon",
+      "name": "Kura-kura Ambon",
+      "status": "already_present",
+      "file": "assets/images/Cuora amboinensis.jpg"
+    },
+    {
+      "id": "tokek",
+      "name": "Tokek",
+      "status": "already_present",
+      "file": "assets/images/tokek.jpg"
+    },
+    {
+      "id": "kadal-terbang",
+      "name": "Kadal Terbang",
+      "status": "already_present",
+      "file": "assets/images/kadal-terbang.jpg"
+    },
+    {
+      "id": "katak-pohon-terbang-wallace",
+      "name": "Katak Pohon Terbang Wallace",
+      "status": "already_present",
+      "file": "assets/images/katak-pohon-terbang-wallace.jpg"
+    },
+    {
+      "id": "salamander-cincin",
+      "name": "Salamander Cincin",
+      "status": "not_found",
+      "file": ""
+    },
+    {
+      "id": "katak-emas-sulawesi",
+      "name": "Katak Emas Sulawesi",
+      "status": "already_present",
+      "file": "assets/images/katak-emas-sulawesi.jpg"
+    },
+    {
+      "id": "katak-mulut-sempit",
+      "name": "Katak Mulut Sempit",
+      "status": "already_present",
+      "file": "assets/images/katak-mulut-sempit.jpg"
+    },
+    {
+      "id": "ikan-arwana-asia",
+      "name": "Ikan Arwana Asia",
+      "status": "already_present",
+      "file": "assets/images/ikan-arwana-asia.jpg"
+    },
+    {
+      "id": "ikan-botia-badut",
+      "name": "Ikan Botia Badut",
+      "status": "already_present",
+      "file": "assets/images/ikan-botia-badut.jpg"
+    },
+    {
+      "id": "ikan-belida",
+      "name": "Ikan Belida",
+      "status": "already_present",
+      "file": "assets/images/ikan-belida.jpg"
+    },
+    {
+      "id": "ikan-pelangi-papua",
+      "name": "Ikan Pelangi Papua",
+      "status": "already_present",
+      "file": "assets/images/ikan-pelangi-papua.jpg"
+    },
+    {
+      "id": "ikan-napoleon",
+      "name": "Ikan Napoleon",
+      "status": "already_present",
+      "file": "assets/images/ikan-napoleon.jpg"
+    },
+    {
+      "id": "ikan-mandarin",
+      "name": "Ikan Mandarin",
+      "status": "already_present",
+      "file": "assets/images/ikan-mandarin.jpg"
+    },
+    {
+      "id": "hiu-berjalan-halmahera",
+      "name": "Hiu Berjalan Halmahera",
+      "status": "already_present",
+      "file": "assets/images/hiu-berjalan-halmahera.jpg"
+    },
+    {
+      "id": "hiu-karang-sirip-hitam",
+      "name": "Hiu Karang Sirip Hitam",
+      "status": "already_present",
+      "file": "assets/images/hiu-karang-sirip-hitam.jpg"
+    },
+    {
+      "id": "kuda-laut-kuda",
+      "name": "Kuda Laut Kuda",
+      "status": "already_present",
+      "file": "assets/images/kuda-laut-kuda.jpg"
+    },
+    {
+      "id": "nautilus",
+      "name": "Nautilus",
+      "status": "already_present",
+      "file": "assets/images/nautilus.jpg"
+    },
+    {
+      "id": "gurita-kelapa",
+      "name": "Gurita Kelapa",
+      "status": "already_present",
+      "file": "assets/images/gurita-kelapa.jpg"
+    },
+    {
+      "id": "cumi-cumi-karang",
+      "name": "Cumi-cumi Karang",
+      "status": "already_present",
+      "file": "assets/images/cumi-cumi-karang.jpg"
+    },
+    {
+      "id": "kepiting-bakau",
+      "name": "Kepiting Bakau",
+      "status": "already_present",
+      "file": "assets/images/kepiting-bakau.jpg"
+    },
+    {
+      "id": "kepiting-biola",
+      "name": "Kepiting Biola",
+      "status": "not_found",
+      "file": ""
+    },
+    {
+      "id": "udang-mantis",
+      "name": "Udang Mantis",
+      "status": "already_present",
+      "file": "assets/images/udang-mantis.jpg"
+    },
+    {
+      "id": "kupu-kupu-sayap-burung-goliath",
+      "name": "Kupu-kupu Sayap Burung Goliath",
+      "status": "already_present",
+      "file": "assets/images/kupu-kupu-sayap-burung-goliath.jpg"
+    },
+    {
+      "id": "kumbang-badak",
+      "name": "Kumbang Badak",
+      "status": "already_present",
+      "file": "assets/images/kumbang-badak.jpg"
+    },
+    {
+      "id": "kumbang-rusa",
+      "name": "Kumbang Rusa",
+      "status": "already_present",
+      "file": "assets/images/kumbang-rusa.jpg"
+    },
+    {
+      "id": "lebah-tanpa-sengat",
+      "name": "Lebah Tanpa Sengat",
+      "status": "already_present",
+      "file": "assets/images/lebah-tanpa-sengat.jpg"
+    },
+    {
+      "id": "laba-laba-merak",
+      "name": "Laba-laba Merak",
+      "status": "already_present",
+      "file": "assets/images/laba-laba-merak.jpg"
+    },
+    {
+      "id": "tarantula-biru",
+      "name": "Tarantula Biru",
+      "status": "already_present",
+      "file": "assets/images/tarantula-biru.jpg"
+    },
+    {
+      "id": "kupu-kupu-raja-brooke",
+      "name": "Kupu-kupu Raja Brooke",
+      "status": "already_present",
+      "file": "assets/images/kupu-kupu-raja-brooke.jpg"
+    },
+    {
+      "id": "bintang-laut-mahkota-duri",
+      "name": "Bintang Laut Mahkota Duri",
+      "status": "already_present",
+      "file": "assets/images/bintang-laut-mahkota-duri.jpg"
+    },
+    {
+      "id": "teripang-pasir",
+      "name": "Teripang Pasir",
+      "status": "already_present",
+      "file": "assets/images/teripang-pasir.jpg"
+    },
+    {
+      "id": "kima-raksasa",
+      "name": "Kima Raksasa",
+      "status": "already_present",
+      "file": "assets/images/kima-raksasa.jpg"
+    },
+    {
+      "id": "nuri-raja-ambon",
+      "name": "Nuri Raja Ambon",
+      "status": "already_present",
+      "file": "assets/images/nuri-raja-ambon.jpg"
+    },
+    {
+      "id": "bidadari-halmah",
+      "name": "Bidadari Halmahera",
+      "status": "already_present",
+      "file": "assets/images/bidadari-halmah.jpg"
+    },
+    {
+      "id": "ikan-mola",
+      "name": "Ikan Mola-Mola",
+      "status": "already_present",
+      "file": "assets/images/ikan-mola.jpg"
+    },
+    {
+      "id": "kijang-kuning",
+      "name": "Kijang Kuning",
+      "status": "already_present",
+      "file": "assets/images/kijang-kuning.jpg"
+    },
+    {
+      "id": "musang-air",
+      "name": "Musang Air",
+      "status": "already_present",
+      "file": "assets/images/musang-air.png"
+    },
+    {
+      "id": "landak-borneo",
+      "name": "Landak Borneo",
+      "status": "already_present",
+      "file": "assets/images/landak-borneo.jpg"
+    },
+    {
+      "id": "ikan-pelangi",
+      "name": "Ikan Pelangi Papua",
+      "status": "already_present",
+      "file": "assets/images/ikan-pelangi.jpg"
+    },
+    {
+      "id": "kelelawar-tapal",
+      "name": "Kelelawar Tapal Kuda",
+      "status": "already_present",
+      "file": "assets/images/kelelawar-tapal.jpg"
+    },
+    {
+      "id": "katak-emas",
+      "name": "Katak Emas Sulawesi",
+      "status": "already_present",
+      "file": "assets/images/katak-emas.jpg"
+    },
+    {
+      "id": "kakatua-putih",
+      "name": "Kakatua Putih",
+      "status": "already_present",
+      "file": "assets/images/kakatua-putih.jpg"
+    },
+    {
+      "id": "nuri-maluku",
+      "name": "Nuri Maluku",
+      "status": "already_present",
+      "file": "assets/images/nuri-maluku.jpg"
+    },
+    {
+      "id": "sigung-sumatra",
+      "name": "Sigung Sumatra",
+      "status": "already_present",
+      "file": "assets/images/sigung-sumatra.jpg"
+    },
+    {
+      "id": "serow-sumatra",
+      "name": "Kambing Hutan Sumatra",
+      "status": "downloaded",
+      "file": "assets/images/serow-sumatra.jpg",
+      "commons_title": "File:Mainland Serow (Capricornis sumatraensis).jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Mainland_Serow_(Capricornis_sumatraensis).jpg",
+      "photographer": "Mahbob Yusof",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "match_score": 102,
+      "match_basis": "scientific_exact_title",
+      "search_query": "\"Capricornis sumatraensis\"",
+      "bytes": 1075386
+    },
+    {
+      "id": "kuau-raja",
+      "name": "Kuau Raja",
+      "status": "downloaded",
+      "file": "assets/images/kuau-raja.jpg",
+      "commons_title": "File:Argusianus argus -Lok Kawi Wildlife Park, Malaysia -male-8a.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Argusianus_argus_-Lok_Kawi_Wildlife_Park,_Malaysia_-male-8a.jpg",
+      "photographer": "Peter Gordon from Vancouver, Canada",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "match_score": 100,
+      "match_basis": "scientific_exact_title",
+      "search_query": "\"Argusianus argus\"",
+      "bytes": 459676
+    },
+    {
+      "id": "rangkong-papan",
+      "name": "Rangkong Papan",
+      "status": "already_present",
+      "file": "assets/images/rangkong-papan.jpg"
+    },
+    {
+      "id": "ikan-gabus",
+      "name": "Ikan Gabus",
+      "status": "already_present",
+      "file": "assets/images/ikan-gabus.jpg"
+    },
+    {
+      "id": "perkutut-jawa",
+      "name": "Perkutut Jawa",
+      "status": "already_present",
+      "file": "assets/images/perkutut-jawa.jpg"
+    },
+    {
+      "id": "celepuk-jawa",
+      "name": "Celepuk Jawa",
+      "status": "already_present",
+      "file": "assets/images/celepuk-jawa.jpg"
+    },
+    {
+      "id": "kura-kura-bulus",
+      "name": "Labi-labi/Bulus",
+      "status": "already_present",
+      "file": "assets/images/kura-kura-bulus.jpg"
+    },
+    {
+      "id": "enggang-kluang",
+      "name": "Enggang Klihingan",
+      "status": "already_present",
+      "file": "assets/images/Enggang Klihingan.jpg"
+    },
+    {
+      "id": "sempidan-kalimantan",
+      "name": "Sempidan Kalimantan",
+      "status": "already_present",
+      "file": "assets/images/sempidan-kalimantan.jpg"
+    },
+    {
+      "id": "burung-madu-sriganti",
+      "name": "Burung Madu Sriganti",
+      "status": "already_present",
+      "file": "assets/images/burung-madu-sriganti.jpg"
+    },
+    {
+      "id": "ikan-banggai",
+      "name": "Ikan Kardinal Banggai",
+      "status": "already_present",
+      "file": "assets/images/ikan-banggai.jpg"
+    },
+    {
+      "id": "perkutut-timor",
+      "name": "Perkutut Timor",
+      "status": "download_error",
+      "file": "",
+      "error": "HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "id": "ular-piton-timor",
+      "name": "Sanca Timor",
+      "status": "already_present",
+      "file": "assets/images/ular-piton-timor.jpg"
+    },
+    {
+      "id": "kuskus-maluku",
+      "name": "Kuskus Gebe",
+      "status": "download_error",
+      "file": "",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "id": "burung-madu-kelapa",
+      "name": "Burung Madu Kelapa",
+      "status": "already_present",
+      "file": "assets/images/burung-madu-kelapa.jpg"
+    },
+    {
+      "id": "cekakak-sungai",
+      "name": "Cekakak Sungai",
+      "status": "already_present",
+      "file": "assets/images/cekakak-sungai.jpg"
+    },
+    {
+      "id": "katak-pohon-kalimantan",
+      "name": "Katak Pohon Kalimantan",
+      "status": "already_present",
+      "file": "assets/images/katak-pohon-kalimantan.jpg"
+    },
+    {
+      "id": "ikan-toman",
+      "name": "Ikan Toman",
+      "status": "already_present",
+      "file": "assets/images/ikan-toman.jpg"
+    },
+    {
+      "id": "tangkasi",
+      "name": "Tangkasi",
+      "status": "already_present",
+      "file": "assets/images/Tarsius spectrumgurskyae.jpg"
+    },
+    {
+      "id": "burung-maleo-ntt",
+      "name": "Burung Gosong Kaki Merah",
+      "status": "already_present",
+      "file": "assets/images/burung-maleo-ntt.jpg"
+    },
+    {
+      "id": "kakatua-sumba",
+      "name": "Kakatua Sumba",
+      "status": "already_present",
+      "file": "assets/images/kakatua-sumba.jpg"
+    },
+    {
+      "id": "kakatua-tanimbar",
+      "name": "Kakatua Tanimbar",
+      "status": "already_present",
+      "file": "assets/images/kakatua-tanimbar.jpg"
+    },
+    {
+      "id": "ular-boiga-maluku",
+      "name": "Ular Pohon Maluku",
+      "status": "already_present",
+      "file": "assets/images/ular-boiga-maluku.jpg"
+    },
+    {
+      "id": "kupu-kupu-bidadari",
+      "name": "Kupu-kupu Bidadari",
+      "status": "already_present",
+      "file": "assets/images/kupu-kupu-bidadari.jpg"
+    },
+    {
+      "id": "burung-madu-halmah",
+      "name": "Burung Madu Halmahera",
+      "status": "already_present",
+      "file": "assets/images/burung-madu-halmah.jpg"
+    },
+    {
+      "id": "cenderawasih-kuning-kecil",
+      "name": "Cenderawasih Kuning Kecil",
+      "status": "already_present",
+      "file": "assets/images/cenderawasih-kuning-kecil.jpg"
+    },
+    {
+      "id": "kadal-biawak-papua",
+      "name": "Biawak Papua",
+      "status": "downloaded",
+      "file": "assets/images/kadal-biawak-papua.png",
+      "commons_title": "File:Varanus salvadorii rangemap.png",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Varanus_salvadorii_rangemap.png",
+      "photographer": "bibliomaniac15, original image LocationNewGuinea.png by Vardion",
+      "license": "Public domain",
+      "license_url": "",
+      "match_score": 100,
+      "match_basis": "scientific_exact_title",
+      "search_query": "\"Varanus salvadorii\"",
+      "bytes": 3912
+    },
+    {
+      "id": "owa-ungko",
+      "name": "Owa Ungko",
+      "status": "already_present",
+      "file": "assets/images/owa-ungko.jpg"
+    },
+    {
+      "id": "ikan-tapah",
+      "name": "Ikan Tapah",
+      "status": "already_present",
+      "file": "assets/images/ikan-tapah.jpg"
+    },
+    {
+      "id": "macan-tutul-jawa",
+      "name": "Macan Tutul Jawa",
+      "status": "already_present",
+      "file": "assets/images/macan-tutul-jawa.jpg"
+    },
+    {
+      "id": "ayam-hutan-hijau",
+      "name": "Ayam Hutan Hijau",
+      "status": "download_error",
+      "file": "",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "id": "kadal-batu-jawa",
+      "name": "Bunglon Surai",
+      "status": "downloaded",
+      "file": "assets/images/kadal-batu-jawa.jpg",
+      "commons_title": "File:Bunglon Surai (Bronchocela jubata).jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Bunglon_Surai_(Bronchocela_jubata).jpg",
+      "photographer": "Jaka firman purnama",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_score": 173,
+      "match_basis": "scientific_exact_title,common_name_exact_title,common_name_title,search_term_title",
+      "search_query": "\"Bronchocela jubata\"",
+      "bytes": 774727
+    },
+    {
+      "id": "babi-janggut",
+      "name": "Babi Berjanggut",
+      "status": "downloaded",
+      "file": "assets/images/babi-janggut.jpg",
+      "commons_title": "File:Sus Barbatus, the Bornean Bearded Pig (12616351323).jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Sus_Barbatus,_the_Bornean_Bearded_Pig_(12616351323).jpg",
+      "photographer": "Dick Culbert from Gibsons, B.C., Canada",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "match_score": 136,
+      "match_basis": "scientific_exact_title,search_term_title",
+      "search_query": "\"Sus barbatus\"",
+      "bytes": 266845
+    },
+    {
+      "id": "kucing-kepala-datar",
+      "name": "Kucing Kepala Datar",
+      "status": "download_error",
+      "file": "",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "id": "julung-sulawesi",
+      "name": "Julang Sulawesi",
+      "status": "download_error",
+      "file": "",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "id": "kuskus-kecil-sulawesi",
+      "name": "Kuskus Kerdil Sulawesi",
+      "status": "downloaded",
+      "file": "assets/images/kuskus-kecil-sulawesi.jpg",
+      "commons_title": "File:Kuskus Sulawesi (Strigocuscus celebensis).jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Kuskus_Sulawesi_(Strigocuscus_celebensis).jpg",
+      "photographer": "Mirwanto Muda",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "match_score": 126,
+      "match_basis": "scientific_exact_title,common_name_title,search_term_title",
+      "search_query": "\"Strigocuscus celebensis\"",
+      "bytes": 352234
+    },
+    {
+      "id": "tikus-raksasa-flores",
+      "name": "Tikus Raksasa Flores",
+      "status": "downloaded",
+      "file": "assets/images/tikus-raksasa-flores.jpg",
+      "commons_title": "File:Papagomys armandvillei.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Papagomys_armandvillei.jpg",
+      "photographer": "Naturalis Biodiversity Center",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_score": 118,
+      "match_basis": "scientific_exact_title,search_term_title",
+      "search_query": "\"Papagomys armandvillei\"",
+      "bytes": 87069
+    },
+    {
+      "id": "burung-gosong-tanimbar",
+      "name": "Burung Gosong Tanimbar",
+      "status": "download_error",
+      "file": "",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "id": "mambruk-victoria",
+      "name": "Mambruk Victoria",
+      "status": "not_found",
+      "file": ""
+    },
+    {
+      "id": "nuri-kabare",
+      "name": "Nuri Kabare",
+      "status": "not_found",
+      "file": ""
+    },
+    {
+      "id": "kelinci-sumatra",
+      "name": "Kelinci Sumatra",
+      "status": "downloaded",
+      "file": "assets/images/kelinci-sumatra.jpg",
+      "commons_title": "File:Sumatraanse haas (Nesolagus netscheri) in een kooi, KITLV 106390.tiff",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Sumatraanse_haas_(Nesolagus_netscheri)_in_een_kooi,_KITLV_106390.tiff",
+      "photographer": "Anonymous Unknown author",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "match_score": 118,
+      "match_basis": "scientific_exact_title,search_term_title",
+      "search_query": "Sumatran striped rabbit",
+      "bytes": 166674
+    },
+    {
+      "id": "cica-daun-sumatra",
+      "name": "Cica-daun Sumatra",
+      "status": "download_error",
+      "file": "",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "id": "langur-hose",
+      "name": "Lutung Hose",
+      "status": "downloaded",
+      "file": "assets/images/langur-hose.jpg",
+      "commons_title": "File:Presbytis hosei.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Presbytis_hosei.jpg",
+      "photographer": "J.Smit",
+      "license": "Public domain",
+      "license_url": "",
+      "match_score": 133,
+      "match_basis": "scientific_exact_title,common_name_title,search_term_description,search_term_title",
+      "search_query": "\"Presbytis hosei\"",
+      "bytes": 526072
+    },
+    {
+      "id": "elang-ular-sulawesi",
+      "name": "Elang Ular Sulawesi",
+      "status": "downloaded",
+      "file": "assets/images/elang-ular-sulawesi.jpg",
+      "commons_title": "File:Spilornis rufipectus.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Spilornis_rufipectus.jpg",
+      "photographer": "Joseph Wolf",
+      "license": "Public domain",
+      "license_url": "",
+      "match_score": 123,
+      "match_basis": "scientific_exact_title,search_term_description,search_term_title",
+      "search_query": "\"Spilornis rufipectus\"",
+      "bytes": 563371
+    },
+    {
+      "id": "biawak-timor",
+      "name": "Biawak Timor",
+      "status": "downloaded",
+      "file": "assets/images/biawak-timor.jpg",
+      "commons_title": "File:Varanus timorensis.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Varanus_timorensis.jpg",
+      "photographer": "Photographer and original uploader is/was Dawson at en.wikipedia",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "match_score": 133,
+      "match_basis": "scientific_exact_title,common_name_title,search_term_description,search_term_title",
+      "search_query": "\"Varanus timorensis\"",
+      "bytes": 22837
+    },
+    {
+      "id": "burung-raja-udang-maluku",
+      "name": "Cekakak Maluku",
+      "status": "downloaded",
+      "file": "assets/images/burung-raja-udang-maluku.jpg",
+      "commons_title": "File:Lazuli kingfisher (Todiramphus lazuli).jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Lazuli_kingfisher_(Todiramphus_lazuli).jpg",
+      "photographer": "James Eaton",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "match_score": 136,
+      "match_basis": "scientific_exact_title,search_term_title",
+      "search_query": "\"Todiramphus lazuli\"",
+      "bytes": 88784
+    },
+    {
+      "id": "gosong-maluku",
+      "name": "Burung Gosong Maluku",
+      "status": "download_error",
+      "file": "",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "id": "kuskus-ornata",
+      "name": "Kuskus Hias",
+      "status": "download_error",
+      "file": "",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "id": "enggang-papua",
+      "name": "Enggang Papua",
+      "status": "already_present",
+      "file": "assets/images/enggang-papua.jpg"
+    }
+  ]
+}

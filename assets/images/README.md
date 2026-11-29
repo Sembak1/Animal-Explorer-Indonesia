@@ -1,0 +1,1 @@
+Foto satwa akan diunduh ke folder ini dengan menjalankan `python download_photos.py` dari folder utama proyek. Setiap foto disimpan sebagai `<id-satwa>.jpg`. Periksa `photo_credits.csv` untuk sumber dan lisensi.
